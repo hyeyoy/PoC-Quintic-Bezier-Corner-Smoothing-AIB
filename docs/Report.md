@@ -9,17 +9,20 @@
 7. [Conclusion](#7-Conclusion)
 
 ## 1. Introduction
-In modern manufacturing, the production of complex mechanical components relies on the integration of computer-aided design (CAD), computer-aided manufacturing (CAM) and computer numerical control (CNC) technologies.
+Modern manufacturing of complex mechanical components relies on the integration of Computer-Aided Design (CAD), Computer-Aided Manufacturing (CAM), and Computer Numerical Control (CNC) technologies.
 
-Computer-aided design (CAD) software is widely used to create these complicated geometries, which can be represented by parametric curves and surfaces, such as NURBS and B-splines.
+CAD systems are used to create the geometry of a part using mathematical representations such as points, curves, surfaces, and volumes. Complex geometries are commonly described by parametric models, including B-splines and NURBS, which provide a flexible and accurate representation of free-form shapes.
 
-In the next stage the computer-numeical manufacturing (CAM) software calculates toolpaths that the tool must follow to fabricate these mechanical parts. It can represent certain parts of these trajectories with linear segments.
+The designed geometry is then transferred to a CAM system, where the machining strategy and the corresponding toolpaths are generated. These toolpaths define the trajectory that the cutting tool must follow to manufacture the desired part.
+![alt text](image.png)
 
-The postprocessor translate these trajectories and operations to CN program adapted to the machine with commands like G1.
+Figure 1. Digital manufacturing chain from CAD design to CNC machining.
 
-The CNC is the controller that intrepret these commands and do the planification and interpolation of the mouvement then commands the axes.
+The generated toolpath is subsequently processed by a postprocessor, which converts the CAM data into a machine-specific NC program. This program contains the motion and machining instructions required by the target machine tool.
 
+Finally, the CNC controller interprets the NC code, performs trajectory interpolation and motion planning, and generates the axis commands necessary to execute the machining process. The complete CAD/CAM/CNC chain enables the transformation of a digital design into a physical component through an automated manufacturing workflow.
 
+Although this digital manufacturing chain is well established, several challenges arise during the generation and execution of toolpaths. These challenges motivate the problem addressed in this work and are discussed in the following section.
 
 ## 2. Problem Statement
 ## 3. Mathematical Formulation
